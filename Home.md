@@ -1,3 +1,3 @@
 ####Setup
 
-1. [Running and testing the Chat SDK](www.google.com)
+1. [Firebase Configuration](https://github.com/chat-sdk/chat-sdk-android/wiki/Chat-SDK-Android:-Firebase-Configuration)
