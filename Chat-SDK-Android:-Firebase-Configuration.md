@@ -76,7 +76,7 @@ Finally you need to create a JSON file for your app on Firebase
 + Click the Android icon
 + Add your App package ID
 + The rest of the instructions are all already covered, finishing should download a Google Services JSON file
-+ Add this JSON file to your sdk file.
++ Add this JSON file to your `sdk` file.
 
 **IMPORTANT:** You need to go through this process twice. The second time you must add the below package name to allow Firebase to connect to your project: `com.braunster.androidchatsdk.firebaseplugin`
 
