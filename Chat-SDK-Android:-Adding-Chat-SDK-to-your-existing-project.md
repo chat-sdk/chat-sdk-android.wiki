@@ -18,7 +18,7 @@ The first stage of adding the Chat SDK to your project involves importing the pr
 
 If you try to sync Gradle you will see that it can't due to some missing parameters. We need to add the SDK Versions to your project. 
 
-+ Go to gradle.properties in the root of your project.
++ Go to `gradle.properties` in the root of your project.
 + Add the following code: (This allows the build versions to be set for the Chat SDK all at once)
 
 ```
@@ -29,7 +29,7 @@ ANDROID_BUILD_TARGET_SDK_VERSION = 23
 ANDROID_COMPILE_SDK_VERSION = 23
 ```
 
->**NOte:** You should make sure that the correct SDK versions and build tools are installed in Android Studio. To do this open the Preferences panel and navigate to `Appearance & Behavour` -> `System Settings` -> `Android SDK` or click on the `SDK Manager` icon in the tool bar. Android SDK versions 4.4 and onwards should be installed. **Android SDK Build-Tools** version 21.1.0 should be installed.
+>**Note:** You should make sure that the correct SDK versions and build tools are installed in Android Studio. To do this open the Preferences panel and navigate to `Appearance & Behavour` -> `System Settings` -> `Android SDK` or click on the `SDK Manager` icon in the tool bar. Android SDK versions 4.4 and onwards should be installed. **Android SDK Build-Tools** version 21.1.0 should be installed.
 
 ####Update Gradle
 
@@ -121,8 +121,8 @@ This code gets the Chat SDK ready to be launched.
 
 To load the Chat SDK we have two different options:
 
-1) Load immediately when the app starts
-2) Load from a button click
++ Load immediately when the app starts
++ Load from a button click
 
 The way we code this differs slightly:
 
@@ -145,6 +145,8 @@ fab.setOnClickListener(new View.OnClickListener() {
     }
 });
 ```
+
+####Adding the activity to the manifest
 
 The final step is to make the login activity available by adding it to our app manifest. Open the `file App` -> `manifests` -> `Android Manifest.xml` and add the following code below any existing activities that may be setup.
 
