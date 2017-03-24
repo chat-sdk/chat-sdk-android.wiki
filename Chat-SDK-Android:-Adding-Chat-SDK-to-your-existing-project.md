@@ -4,7 +4,9 @@ The Android Chat SDK comes ready to go straight from the box. Download a clone f
 
 Before you start we recommend watching the following video which runs through the entire process.
 
-<a href="https://www.youtube.com/watch?v=sMSlD_fftr0" target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/AddChatAndroid.png)</a>
+<a href="" target="_blank"">
+
+[![Youtube video tutorial - Click here](http://chatsdk.co/wp-content/uploads/2017/02/AddChatAndroid.png)](https://www.youtube.com/watch?v=sMSlD_fftr0)
 
 The first stage of adding the Chat SDK to your project involves importing the project modules into your project.
 
@@ -31,7 +33,7 @@ ANDROID_COMPILE_SDK_VERSION = 23
 
 >**Note:** You should make sure that the correct SDK versions and build tools are installed in Android Studio. To do this open the Preferences panel and navigate to `Appearance & Behavour` -> `System Settings` -> `Android SDK` or click on the `SDK Manager` icon in the tool bar. Android SDK versions 4.4 and onwards should be installed. **Android SDK Build-Tools** version 21.1.0 should be installed.
 
-####Update Gradle
+#### Update Gradle
 
 Now you need to ensure that the following repositories have been added to your project's **build.gradle (Project: Your-project-name)**:
 
@@ -86,7 +88,7 @@ dependencies {
 
 Synch Gradle again and we are ready to launch the Chat SDK activity.
 
-##Launching the Chat SDK login Activity
+## Launching the Chat SDK login Activity
 
 Open up your app's main activity. It should be in `App` -> `java` -> `Your app namespace` -> `Main Activity`
 
@@ -126,14 +128,14 @@ To load the Chat SDK we have two different options:
 
 The way we code this differs slightly:
 
-####Load Chat SDK when app loads
+#### Load Chat SDK when app loads
 
 ```
 Intent myIntent = new Intent(this, ChatSDKLoginActivity.class);
 startActivity(myIntent);
 ```
 
-####Load Chat SDK on a button click
+#### Load Chat SDK on a button click
 
 ```
 FloatingActionButton fab = (FloatingActionButton) findViewById(R.id.fab);
@@ -146,7 +148,7 @@ fab.setOnClickListener(new View.OnClickListener() {
 });
 ```
 
-####Adding the activity to the manifest
+#### Adding the activity to the manifest
 
 The final step is to make the login activity available by adding it to our app manifest. Open the `file App` -> `manifests` -> `Android Manifest.xml` and add the following code below any existing activities that may be setup.
 
