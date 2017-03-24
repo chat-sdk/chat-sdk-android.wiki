@@ -4,8 +4,6 @@ The Android Chat SDK comes ready to go straight from the box. Download a clone f
 
 Before you start we recommend watching the following video which runs through the entire process.
 
-<a href="" target="_blank"">
-
 [![Youtube video tutorial - Click here](http://chatsdk.co/wp-content/uploads/2017/02/AddChatAndroid.png)](https://www.youtube.com/watch?v=sMSlD_fftr0)
 
 The first stage of adding the Chat SDK to your project involves importing the project modules into your project.
